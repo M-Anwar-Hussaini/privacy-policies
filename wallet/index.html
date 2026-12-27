@@ -43,28 +43,27 @@
 <li>Your expenses: amount, title, description, date and category</li>
 <li>Your categories and settings, such as language, calendar, theme and reminder time</li>
 <li>If you connect a Google account: its email address and when the last backup was made</li>
-<li>If you set a PIN: a protected (salted and hashed) form of the PIN and of its recovery code, never the PIN itself. If the recovery code is waiting to be emailed, it is kept encrypted on the phone until it is sent.</li>
+<li>If you set a PIN: a protected (salted and hashed) form of the PIN and of its recovery code, never the PIN itself.</li>
 </ul>
 <p>You can erase all of this by clearing the app's storage in your phone's settings, or by uninstalling the app.</p>
-<h2>Google Drive and Gmail (optional)</h2>
-<p>Wallet works without a Google account. If you choose to connect one, it asks for these permissions:</p>
+<h2>Google Drive (optional)</h2>
+<p>Wallet works without a Google account. If you choose to connect one, it asks for one permission:</p>
 <ul>
-<li><strong>Google Drive, only files created by Wallet</strong> (<code>drive.file</code>): to save backups of your expenses in a "Wallet Backups" folder in your own Drive, list them, restore them, and delete the oldest ones. The app keeps the newest 15. It cannot see your other files. It also reads your account's email address, to show which account is connected and to address emails to you.</li>
-<li><strong>Gmail, send only</strong> (<code>gmail.send</code>), asked for only if you turn on emailed copies: to send a copy of your backup and your PIN recovery code from your own address to yourself. Wallet cannot read your mail, and it sends to nobody else.</li>
+<li><strong>Google Drive, only files created by Wallet</strong> (<code>drive.file</code>): to save backups of your expenses in a "Wallet Backups" folder in your own Drive, list them, restore them, and delete the oldest ones. The app keeps the newest 15. It cannot see your other files. It also reads your account's email address, to show which account is connected.</li>
 </ul>
 <p>This data goes directly between your phone and Google over an encrypted connection. There is no developer server in between, and the developer cannot see it. The backup files themselves are not encrypted with a password, so anyone who can open your Google account can read them.</p>
-<p>You can disconnect at any time in Settings › Backup, or at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. Backups already in your Drive and emails already sent stay there until you delete them.</p>
+<p>You can disconnect at any time in Settings › Backup, or at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. Backups already in your Drive stay there until you delete them.</p>
 <p>Wallet's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Google user data is used only for the features described here. It is not sold, not used for advertising, not used to train AI models, and not read by any person.</p>
 <h2>Android backup</h2>
 <p>If backup is turned on in your phone's settings, Android may include Wallet's expenses and settings in your device backup, so they can be restored on a new phone. Google handles that backup under your account settings. It does not include your PIN.</p>
 <h2>Exporting and sharing</h2>
-<p>When you export or share a backup file, it goes only to the folder or app you choose. That app's own privacy policy then applies.</p>
+<p>When you export or share a backup file, your expenses or your PIN recovery code, it goes only to the folder or app you choose. That app's own privacy policy then applies.</p>
 <h2>Permissions</h2>
 <ul>
 <li><strong>Microphone:</strong> only while you use dictation for a title or description. Speech is turned into text on your phone. The sound is not saved and not sent anywhere.</li>
 <li><strong>Notifications, alarms and running at startup:</strong> to show the daily reminder at the time you choose, also after a restart.</li>
 <li><strong>Fingerprint or face:</strong> to unlock the app, if you turn it on. Android does the check, and Wallet only learns whether it succeeded.</li>
-<li><strong>Internet:</strong> only for the optional Google features above.</li>
+<li><strong>Internet:</strong> only for the optional Google Drive backup above.</li>
 </ul>
 <h2>Children</h2>
 <p>Wallet is not directed at children under 13, and the developer collects no personal information from anyone.</p>
